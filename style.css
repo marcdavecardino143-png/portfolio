@@ -1,0 +1,168 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  background:#0b0f1a;
+  color:white;
+}
+
+/* LAYOUT */
+.container{
+  display:flex;
+  min-height:100vh;
+}
+
+/* LEFT PANEL */
+.left{
+  width:320px;
+  padding:40px;
+  background:linear-gradient(160deg,#4f46e5,#9333ea,#06b6d4);
+  position:fixed;
+  height:100%;
+  box-shadow:0 0 40px rgba(0,0,0,0.4);
+}
+
+.left h1{
+  font-size:36px;
+  line-height:1.2;
+}
+
+.tag{
+  margin-top:10px;
+  opacity:.9;
+}
+
+.loc{
+  margin:15px 0 30px;
+  font-size:14px;
+}
+
+.left nav a{
+  display:block;
+  margin:12px 0;
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+
+.left nav a:hover{
+  transform:translateX(6px);
+}
+
+/* PROFILE IMAGE */
+.profile{
+  margin:25px 0;
+  text-align:center;
+}
+
+.profile img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid rgba(255,255,255,0.7);
+  box-shadow:0 0 25px rgba(255,255,255,0.4);
+  transition:.4s;
+}
+
+.profile img:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 40px rgba(255,255,255,0.8);
+}
+
+/* RIGHT SIDE */
+.right{
+  margin-left:320px;
+  padding:50px;
+  width:100%;
+}
+
+/* CARDS */
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  border-radius:18px;
+  padding:30px;
+  margin-bottom:30px;
+  border:1px solid rgba(255,255,255,0.1);
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+/* PROJECT GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.project{
+  position:relative;
+  overflow:hidden;
+  border-radius:14px;
+}
+
+.project img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  display:block;
+  transition:.5s;
+}
+
+.project span{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:10px;
+  background:rgba(0,0,0,.6);
+  text-align:center;
+  font-size:14px;
+}
+
+.project:hover img{
+  transform:scale(1.1);
+}
+
+/* SKILLS */
+.bar{
+  background:#111827;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.bar span{
+  display:block;
+  height:8px;
+  background:linear-gradient(90deg,#06b6d4,#8b5cf6);
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  opacity:.6;
+  padding:20px;
+}
+
+/* REVEAL ANIMATION */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:none;
+}
